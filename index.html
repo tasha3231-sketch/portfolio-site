@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Site</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="noise"></div>
+
+  <nav class="top-nav">
+    <a href="#home">Главная</a>
+    <a href="#approach">Подход</a>
+    <a href="#products">Продукты</a>
+    <a href="#about">Обо мне</a>
+    <a href="#projects">Примеры</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <header class="hero" id="home">
+    <p class="eyebrow">Vibe Coder / Web & AI Experiences</p>
+    <h1>Я делаю сайты и digital-проекты, которые ощущаются как вайб, а работают как система</h1>
+    <p class="hero-text">
+      Собираю структуру, подачу и логику так, чтобы человек не просто смотрел — а доходил до действия.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn primary">Посмотреть проекты</a>
+      <button class="btn secondary" id="openQuiz">Проверить свой сайт</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section punch">
+      <h2>Большинство сайтов выглядят нормально.<br><span>Но не работают.</span></h2>
+      <div class="punch-grid">
+        <p>не цепляют</p>
+        <p>не ведут</p>
+        <p>не запоминаются</p>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
+      <div class="section-head">
+        <p class="eyebrow">Разница</p>
+        <h2>Не в дизайне. В том, как это работает.</h2>
+      </div>
+
+      <div class="compare-grid">
+        <article class="compare-card muted">
+          <span>Обычно</span>
+          <h3>Красивый сайт</h3>
+          <p>Общий заголовок, много текста, мало смысла. Человек смотрит — и не понимает, зачем ему оставаться.</p>
+        </article>
+
+        <article class="compare-card glow">
+          <span>Как делаю я</span>
+          <h3>Сайт, который ведёт</h3>
+          <p>Первый экран цепляет, блоки идут как сценарий, а каждый шаг помогает человеку приблизиться к решению.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section path">
+      <div class="section-head">
+        <p class="eyebrow">Путь</p>
+        <h2>Как человек доходит до действия</h2>
+      </div>
+
+      <div class="path-line">
+        <div>Сайт</div>
+        <div>Интерес</div>
+        <div>Вовлечение</div>
+        <div>Решение</div>
+      </div>
+
+      <p class="big-note">Продажа — это не кнопка. Это путь, по которому вы провели человека.</p>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-head">
+        <p class="eyebrow">Продукты</p>
+        <h2>Как я делаю — и что это даёт</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Лендинг</h3>
+          <p>Сильный первый экран, сценарий, акценты.</p>
+          <strong>→ человек понимает ценность и доходит до действия</strong>
+        </article>
+
+        <article class="card">
+          <h3>Портфолио</h3>
+          <p>Показывает не только работы, а стиль, уровень и мышление.</p>
+          <strong>→ появляется доверие</strong>
+        </article>
+
+        <article class="card">
+          <h3>Промо-страница</h3>
+          <p>Убираю лишнее и веду к конкретному шагу.</p>
+          <strong>→ меньше потерь внимания</strong>
+        </article>
+
+        <article class="card">
+          <h3>Интерактив</h3>
+          <p>Квиз, калькулятор или демо, где человек участвует.</p>
+          <strong>→ вовлечение и вау-эффект</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-photo">
+        <img src="images/about-me.jpg" alt="Татьяна — vibe coder">
+      </div>
+
+      <div class="about-text">
+        <p class="eyebrow">Обо мне</p>
+        <h2>Я не просто пишу код. Я собираю впечатление.</h2>
+        <p>
+          Работаю на стыке сайтов, визуала, UX и AI-инструментов.
+          Для меня сайт — это не набор блоков, а опыт: ритм, подача, структура
+          и то, как человек чувствует себя внутри интерфейса.
+        </p>
+        <p>
+          Я делаю лендинги, портфолио, промо-страницы и интерактивы,
+          которые выглядят современно, но главное — помогают человеку понять ценность
+          и сделать следующий шаг.
+        </p>
+      </div>
+    </section>
+
+    <section class="section quiz-entry">
+        <p class="eyebrow">Мини-диагностика</p>
+        <h2>Проверь, где сайт теряет внимание</h2>
+        <p>Ответь на 5 вопросов — и увидишь, что мешает человеку дойти до действия.</p>
+        <button class="btn primary" id="openQuiz2">Проверить свой сайт</button>
+      </section>
+
+    <section class="section" id="projects">
+      <div class="section-head">
+        <p class="eyebrow">Примеры</p>
+        <h2>Работы и концепты</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project">
+          <h3>AI Landing Experience</h3>
+          <p>Лендинг с сильным первым экраном, структурой и визуальным ритмом.</p>
+        </article>
+
+        <article class="project">
+          <h3>Portfolio for Expert</h3>
+          <p>Личный сайт, который показывает не просто кейсы, а уровень человека.</p>
+        </article>
+
+        <article class="project">
+          <h3>Interactive Diagnostic</h3>
+          <p>Квиз, который помогает увидеть, почему сайт не ведёт к результату.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section manifesto">
+      <h2>Хороший сайт — это не когда “нормально сделано”.</h2>
+      <p>Это когда он начинает работать.</p>
+    </section>
+
+    <section class="section contact" id="contacts">
+      <h2>Ты можешь сделать сайт.<br>А можешь провести человека до результата.</h2>
+      <div class="contact-links">
+        <a href="https://t.me/tatishablin" target="_blank">Telegram</a>
+        <a href="mailto:denta3231@yandex.ru">Email</a>
+        <a href="https://vk.com/tatishablin" target="_blank">VK</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="quiz-modal" id="quizModal">
+    <div class="quiz-box">
+      <button class="close" id="closeQuiz">×</button>
+      <div class="progress"><div id="progressBar"></div></div>
+
+      <div id="quizStart" class="quiz-screen active">
+        <p class="eyebrow">Диагностика</p>
+        <h2>Проверь, как работает твой сайт</h2>
+        <p>2 минуты — и ты увидишь, где теряется результат.</p>
+        <button class="btn primary" id="startQuiz">Начать диагностику</button>
+      </div>
+
+      <div id="quizQuestion" class="quiz-screen">
+        <p class="eyebrow" id="stepText">1 из 5</p>
+        <h2 id="questionTitle"></h2>
+        <div id="answers" class="answers"></div>
+      </div>
+
+      <div id="quizLoading" class="quiz-screen">
+        <h2>Анализируем...</h2>
+        <p>Собираем поведение пользователя. Ищем точки потерь.</p>
+      </div>
+
+      <div id="quizResult" class="quiz-screen">
+        <h2>Вот что происходит сейчас</h2>
+        <p id="resultText"></p>
+        <h3>Что можно изменить</h3>
+        <ul>
+          <li>усилить первый экран</li>
+          <li>выстроить структуру</li>
+          <li>добавить вовлечение</li>
+          <li>собрать подачу</li>
+        </ul>
+        <a href="https://t.me/tatishablin" target="_blank" class="btn primary">Обсудить проект</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
